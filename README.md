@@ -1,4 +1,14 @@
-## Hi there 👋
+# Hi 👋, I'm Prafull Varshney
+### First-year B.Tech CSE Student | Learning C, C++ & Python
+
+- 🌱 Currently learning C, C++ and Python  
+- 🧰 Uploading small programs and projects here  
+- 🎯 Goal: Become a Software Developer & get internships in future
+
+## 🛠️ Tech Stack (Learning)
+C | C++ | Python | Git & GitHub
+
+Thanks for visiting my profile! 😊
 
 <!--
 **prafullvarshneytech-sketch/prafullvarshneytech-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
