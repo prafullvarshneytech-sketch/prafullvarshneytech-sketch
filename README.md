@@ -1,12 +1,42 @@
 # Hi 👋, I'm Prafull Varshney
-### First-year B.Tech CSE Student | Learning C, C++ & Python
 
-- 🌱 Currently learning C, C++ and Python  
-- 🧰 Uploading small programs and projects here  
-- 🎯 Goal: Become a Software Developer & get internships in future
+🎓 First-year B.Tech CSE Student
+💻 Aspiring Software Developer
+
+---
+
+## 🚀 About Me
+
+* 🌱 Started with **C programming** in my first semester
+* ☕ Currently learning **Java**
+* 📚 Focusing on **Data Structures & Algorithms (DSA)**
+* 📂 Uploading my learning projects on GitHub
+* 🎯 Goal: Get internships and become a Software Developer
+
+---
 
 ## 🛠️ Tech Stack (Learning)
-C | C++ | Python | Git & GitHub
+
+* C (Basics)
+* Java (Currently Learning)
+* Git & GitHub
+
+---
+
+## 📈 Learning Journey
+
+* Began programming with C
+* Now shifting focus to Java for development and DSA
+
+---
+
+## 🎯 Current Focus
+
+* Java Programming
+* Problem Solving (DSA)
+* Building beginner projects
+
+---
 
 Thanks for visiting my profile! 😊
 
